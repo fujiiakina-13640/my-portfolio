@@ -1,5 +1,7 @@
 .skills {
-  padding: 80px 0px;
+  width: 100%;
+  padding: 80px 16px;
+  box-sizing: border-box;
   background-color: #f6f7fb;
 }
 
@@ -20,8 +22,8 @@
   margin: 0 auto;
   display: grid;
   text-decoration: none;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));
-  gap: 80px;
+  grid-template-columns: 1fr;
+  gap: 48px;
 }
 
 .item {
@@ -70,32 +72,25 @@
 
 /* レスポンシブ・モバイル表示 */
 
-@media screen and (min-width: 767px) {
-.skills {
-    padding: 80px 8px;
-  }
+/* モバイル */
+.list {
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+/* タブレット以上 */
+@media screen and (min-width: 768px) {
+
   .list {
-    justify-items: center;
-  }
-  .item {
-    width: 100%;
-    max-width: 380px;
-    margin: 0 auto;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
   }
 }
 
-
-@media (max-width: 1023px) {
-  .skills {
-    padding: 80px 8px;
-  }
+/* PC */
+@media (min-width: 1024px) {
   .list {
-    justify-items: center;
-  }
-  .item {
-    width: 100%;
-    max-width: 380px;
-    margin: 0 auto;
+    gap: 80px;
   }
 }
 
