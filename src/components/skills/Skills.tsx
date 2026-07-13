@@ -4,7 +4,7 @@ import styles from "./Skills.module.css";
 export default function Skills() {
   return (
     <section id="skills" className={styles.skills}>
-      <h2 className={styles.title}>Skills</h2>
+      <h2 className={styles.title}>スキル</h2>
 
       <ul className={styles.list}>
         {skills.map((skill) => (

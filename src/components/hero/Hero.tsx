@@ -8,12 +8,8 @@ export default function Hero() {
         <img src="/images/icon/profile.png" alt="Profile Image" />
       </div>
 
-      <h1 className={styles.name}>藤井愛和 / ふじい あきな</h1>
-      <p className = {styles.text}>
-        フリーランスwebコーダーのfuji1403です。
-        <br />
-        コーディングを中心にWeb制作を行っております。
-      </p>
+      <h1 className={styles.name}>fuji1403</h1>
+      
     </section>
   );
 };

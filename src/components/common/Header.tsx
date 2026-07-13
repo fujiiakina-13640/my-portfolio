@@ -22,9 +22,9 @@ const Header = () => {
       {/* ナビゲーション */}
       <nav className={`${styles.nav} ${isOpen ? styles.open : ''}`}>
       <ul className={styles.navList}>
-        <li><a href="#skills" onClick={() => setIsOpen(false)}>Skills</a></li>
-        <li><a href="#works" onClick={() => setIsOpen(false)}>Works</a></li>
-        <li><a href="#contact" onClick={() => setIsOpen(false)}>Contact</a></li>
+        <li><a href="#skills" onClick={() => setIsOpen(false)}>スキル</a></li>
+        <li><a href="#works" onClick={() => setIsOpen(false)}>作品集</a></li>
+        <li><a href="#contact" onClick={() => setIsOpen(false)}>コンタクト</a></li>
       </ul>
       </nav>
     </header>

@@ -57,7 +57,7 @@ ${message}
 
   return (
     <section id="contact" className={styles.contact}>
-      <h2 className={styles.formTitle}>Contact</h2>
+      <h2 className={styles.formTitle}>コンタクト</h2>
 
       <p>
         お問い合わせは Eメール、または こちらのフォームからお願いいたします。
