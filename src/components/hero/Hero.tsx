@@ -8,7 +8,7 @@ export default function Hero() {
         <img src="/images/icon/profile.png" alt="Profile Image" />
       </div>
 
-      <h1 className={styles.name}>藤井 愛和 / ふじい あきな</h1>
+      <h1 className={styles.name}>AKINA FUJII / fuji1403</h1>
   
     </section>
   );

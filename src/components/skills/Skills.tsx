@@ -4,6 +4,7 @@ import styles from "./Skills.module.css";
 export default function Skills() {
   return (
     <section id="skills" className={styles.skills}>
+      <img src="/images/icon/line.png" alt="" className={styles.line} />
       <h2 className={styles.title}>スキル</h2>
 
       <ul className={styles.list}>

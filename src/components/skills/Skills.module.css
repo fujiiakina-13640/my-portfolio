@@ -1,6 +1,6 @@
 .skills {
-  width: 100%;
-  padding: 80px 16px;
+  margin: 0;
+  padding: 0 20px 80px;
   box-sizing: border-box;
   background-color: #f6f7fb;
 }
@@ -9,10 +9,18 @@
   list-style: none;
 }
 
+.line {
+  display: block;
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+
 .title {
   color: #555;
   font-size: 32px;
   text-align: center;
+  margin-top: 60px;
   margin-bottom: 48px;
 }
 

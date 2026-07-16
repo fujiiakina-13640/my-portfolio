@@ -51,12 +51,14 @@ ${message}
       setEmail('');
       setMessage('');
     } catch (error) {
+      console.error("エラー:", error);
       alert('送信に失敗しました。時間をおいて再度お試しください。');
     }
   };
 
   return (
     <section id="contact" className={styles.contact}>
+      <img src="/images/icon/line.png" alt="" className={styles.line} />
       <h2 className={styles.formTitle}>コンタクト</h2>
 
       <p>
@@ -109,6 +111,7 @@ ${message}
         </div>
         </form>
       </div>
+      <img src="/images/icon/line.png" alt="" className={styles.underline} />
     </section>
   );
 }
